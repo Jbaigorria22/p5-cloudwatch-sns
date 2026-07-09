@@ -1,0 +1,14 @@
+# Terraform state
+*.tfstate
+*.tfstate.*
+
+# Terraform working directory
+.terraform/
+.terraform.lock.hcl
+
+# Variable files (pueden contener datos sensibles)
+*.tfvars
+!*.tfvars.example
+
+# Plan files
+*.tfplan

@@ -1,0 +1,4 @@
+aws_region    = "sa-east-1"
+alert_email   = "tu-email@ejemplo.com"
+instance_type = "t2.micro"
+project_name  = "p5-cloudwatch-sns"
